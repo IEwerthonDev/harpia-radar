@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-08T16:53:06Z",
+    "generated_at": "2026-12-09T19:05:58Z",
     "schema_version": 1,
     "window_days": 90,
     "projects": [
@@ -7,11 +7,11 @@
             "id": "sped-nfe",
             "status": "ok",
             "metrics": {
-                "last_commit_at": "2026-12-08",
+                "last_commit_at": "2026-12-09",
                 "last_release_at": "2026-11-13",
-                "commits_90d": 60,
+                "commits_90d": 64,
                 "authors_90d": 8,
-                "top_author_share": 0.7333,
+                "top_author_share": 0.75,
                 "bus_factor": 1,
                 "archived": false,
                 "license": "NOASSERTION",
@@ -28,13 +28,13 @@
             "metrics": {
                 "last_commit_at": "2026-12-05",
                 "last_release_at": "2026-10-26",
-                "commits_90d": 32,
-                "authors_90d": 11,
-                "top_author_share": 0.25,
+                "commits_90d": 31,
+                "authors_90d": 10,
+                "top_author_share": 0.2581,
                 "bus_factor": 3,
                 "archived": false,
                 "license": "NOASSERTION",
-                "open_issues": 80
+                "open_issues": 81
             },
             "health": {
                 "activity": "active",
@@ -83,19 +83,19 @@
             "id": "nfse-php",
             "status": "ok",
             "metrics": {
-                "last_commit_at": "2026-12-04",
+                "last_commit_at": "2026-12-09",
                 "last_release_at": "2026-11-30",
-                "commits_90d": 19,
+                "commits_90d": 20,
                 "authors_90d": 10,
-                "top_author_share": 0.2632,
-                "bus_factor": 3,
+                "top_author_share": 0.25,
+                "bus_factor": 2,
                 "archived": false,
                 "license": "MIT",
                 "open_issues": 8
             },
             "health": {
                 "activity": "active",
-                "sustainability": "well_distributed"
+                "sustainability": "few_people"
             }
         },
         {
