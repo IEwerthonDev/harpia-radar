@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-12T20:52:30Z",
+    "generated_at": "2026-12-13T20:02:57Z",
     "schema_version": 1,
     "window_days": 90,
     "projects": [
@@ -9,9 +9,9 @@
             "metrics": {
                 "last_commit_at": "2026-12-12",
                 "last_release_at": "2026-11-13",
-                "commits_90d": 58,
+                "commits_90d": 57,
                 "authors_90d": 9,
-                "top_author_share": 0.7069,
+                "top_author_share": 0.7018,
                 "bus_factor": 1,
                 "archived": false,
                 "license": "NOASSERTION",
@@ -28,17 +28,17 @@
             "metrics": {
                 "last_commit_at": "2026-12-05",
                 "last_release_at": "2026-10-26",
-                "commits_90d": 24,
-                "authors_90d": 10,
-                "top_author_share": 0.2917,
-                "bus_factor": 3,
+                "commits_90d": 22,
+                "authors_90d": 9,
+                "top_author_share": 0.3182,
+                "bus_factor": 2,
                 "archived": false,
                 "license": "NOASSERTION",
                 "open_issues": 81
             },
             "health": {
                 "activity": "active",
-                "sustainability": "well_distributed"
+                "sustainability": "few_people"
             }
         },
         {
