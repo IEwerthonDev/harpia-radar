@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-14T22:55:00Z",
+    "generated_at": "2026-12-16T01:21:29Z",
     "schema_version": 1,
     "window_days": 90,
     "projects": [
@@ -7,11 +7,11 @@
             "id": "sped-nfe",
             "status": "ok",
             "metrics": {
-                "last_commit_at": "2026-12-12",
+                "last_commit_at": "2026-12-15",
                 "last_release_at": "2026-12-12",
-                "commits_90d": 57,
+                "commits_90d": 62,
                 "authors_90d": 9,
-                "top_author_share": 0.7018,
+                "top_author_share": 0.7258,
                 "bus_factor": 1,
                 "archived": false,
                 "license": "NOASSERTION",
@@ -28,9 +28,9 @@
             "metrics": {
                 "last_commit_at": "2026-12-05",
                 "last_release_at": "2026-10-26",
-                "commits_90d": 22,
+                "commits_90d": 21,
                 "authors_90d": 9,
-                "top_author_share": 0.3182,
+                "top_author_share": 0.3333,
                 "bus_factor": 2,
                 "archived": false,
                 "license": "NOASSERTION",
