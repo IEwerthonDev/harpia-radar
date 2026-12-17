@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-16T16:05:52Z",
+    "generated_at": "2026-12-17T11:46:01Z",
     "schema_version": 1,
     "window_days": 90,
     "projects": [
@@ -26,15 +26,15 @@
             "id": "sped-da",
             "status": "ok",
             "metrics": {
-                "last_commit_at": "2026-12-05",
-                "last_release_at": "2026-10-26",
-                "commits_90d": 21,
-                "authors_90d": 9,
-                "top_author_share": 0.3333,
+                "last_commit_at": "2026-12-16",
+                "last_release_at": "2026-12-17",
+                "commits_90d": 45,
+                "authors_90d": 15,
+                "top_author_share": 0.4,
                 "bus_factor": 2,
                 "archived": false,
                 "license": "NOASSERTION",
-                "open_issues": 82
+                "open_issues": 61
             },
             "health": {
                 "activity": "active",
