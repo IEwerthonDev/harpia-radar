@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-18T11:27:25Z",
+    "generated_at": "2026-12-19T10:52:08Z",
     "schema_version": 1,
     "window_days": 90,
     "projects": [
@@ -7,15 +7,15 @@
             "id": "sped-nfe",
             "status": "ok",
             "metrics": {
-                "last_commit_at": "2026-12-15",
-                "last_release_at": "2026-12-12",
-                "commits_90d": 62,
-                "authors_90d": 9,
-                "top_author_share": 0.7258,
+                "last_commit_at": "2026-12-18",
+                "last_release_at": "2026-12-15",
+                "commits_90d": 70,
+                "authors_90d": 10,
+                "top_author_share": 0.7,
                 "bus_factor": 1,
                 "archived": false,
                 "license": "NOASSERTION",
-                "open_issues": 16
+                "open_issues": 17
             },
             "health": {
                 "activity": "active",
@@ -45,15 +45,15 @@
             "id": "sped-cte",
             "status": "ok",
             "metrics": {
-                "last_commit_at": "2026-12-04",
+                "last_commit_at": "2026-12-18",
                 "last_release_at": "2025-06-18",
-                "commits_90d": 14,
-                "authors_90d": 4,
-                "top_author_share": 0.4286,
+                "commits_90d": 16,
+                "authors_90d": 5,
+                "top_author_share": 0.4375,
                 "bus_factor": 2,
                 "archived": false,
                 "license": "NOASSERTION",
-                "open_issues": 18
+                "open_issues": 16
             },
             "health": {
                 "activity": "active_no_recent_release",
