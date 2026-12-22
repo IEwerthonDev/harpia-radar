@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-21T13:13:31Z",
+    "generated_at": "2026-12-22T12:49:09Z",
     "schema_version": 1,
     "window_days": 90,
     "projects": [
@@ -9,13 +9,13 @@
             "metrics": {
                 "last_commit_at": "2026-12-21",
                 "last_release_at": "2026-12-21",
-                "commits_90d": 72,
-                "authors_90d": 10,
-                "top_author_share": 0.6944,
+                "commits_90d": 78,
+                "authors_90d": 11,
+                "top_author_share": 0.6923,
                 "bus_factor": 1,
                 "archived": false,
                 "license": "NOASSERTION",
-                "open_issues": 17
+                "open_issues": 16
             },
             "health": {
                 "activity": "active",
