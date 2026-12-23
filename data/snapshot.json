@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-22T12:49:09Z",
+    "generated_at": "2026-12-23T12:27:58Z",
     "schema_version": 1,
     "window_days": 90,
     "projects": [
@@ -34,7 +34,7 @@
                 "bus_factor": 2,
                 "archived": false,
                 "license": "NOASSERTION",
-                "open_issues": 40
+                "open_issues": 41
             },
             "health": {
                 "activity": "active",
@@ -45,11 +45,11 @@
             "id": "sped-cte",
             "status": "ok",
             "metrics": {
-                "last_commit_at": "2026-12-21",
+                "last_commit_at": "2026-12-23",
                 "last_release_at": "2025-06-18",
-                "commits_90d": 20,
-                "authors_90d": 6,
-                "top_author_share": 0.4,
+                "commits_90d": 21,
+                "authors_90d": 7,
+                "top_author_share": 0.381,
                 "bus_factor": 2,
                 "archived": false,
                 "license": "NOASSERTION",
