@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-26T11:46:57Z",
+    "generated_at": "2026-12-27T11:54:18Z",
     "schema_version": 1,
     "window_days": 90,
     "projects": [
@@ -34,7 +34,7 @@
                 "bus_factor": 2,
                 "archived": false,
                 "license": "NOASSERTION",
-                "open_issues": 42
+                "open_issues": 43
             },
             "health": {
                 "activity": "active",
