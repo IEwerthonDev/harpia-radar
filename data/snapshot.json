@@ -1,5 +1,5 @@
 {
-    "generated_at": "2026-12-27T11:54:18Z",
+    "generated_at": "2026-12-28T14:32:35Z",
     "schema_version": 1,
     "window_days": 90,
     "projects": [
@@ -91,7 +91,7 @@
                 "bus_factor": 3,
                 "archived": false,
                 "license": "MIT",
-                "open_issues": 7
+                "open_issues": 8
             },
             "health": {
                 "activity": "active",
